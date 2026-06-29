@@ -1,0 +1,14 @@
+{
+  "name": "claude-plugin-stub",
+  "description": "Minimal stub plugin for validating marketplace plugin installation, skill loading, and agent registration",
+  "version": "1.0.0",
+  "author": {
+    "name": "Oscar Botteri",
+    "email": "oscar.botteri@lumenalta.com"
+  },
+  "keywords": [
+    "stub",
+    "marketplace",
+    "testing"
+  ]
+}
